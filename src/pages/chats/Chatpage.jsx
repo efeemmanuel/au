@@ -237,7 +237,7 @@ export default function ChatPage({
                 className="lg:hidden flex items-center gap-1.5 rounded-full bg-[#0F2C52] text-white text-[11px] font-semibold px-3 py-1.5 hover:bg-[#0F2C52]/90 active:scale-[0.97] transition-all"
               >
                 <Lock className="h-3 w-3" />
-                Pay
+                Pay via Escrow
               </button>
 
               {/* Mobile-only: open negotiation/order details */}
