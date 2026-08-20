@@ -6,6 +6,7 @@ import {
   MoreVertical,
   ShieldCheck,
   Lock,
+  Receipt,
   Info,
 } from "lucide-react";
 import Navbar from "../../components/Navbar";
@@ -224,17 +225,30 @@ export default function ChatPage({
                 )}
               </div>
             </div>
-            <div className="flex items-center gap-4 text-slate-400 flex-shrink-0">
+
+            <div className="flex items-center gap-3 text-slate-400 flex-shrink-0">
               <button aria-label="Call" className="hover:text-slate-600 transition-colors">
                 <Phone className="h-4.5 w-4.5" />
               </button>
+
+              {/* Mobile-only quick pay badge */}
+              <button
+                onClick={onPayEscrow}
+                className="lg:hidden flex items-center gap-1.5 rounded-full bg-[#0F2C52] text-white text-[11px] font-semibold px-3 py-1.5 hover:bg-[#0F2C52]/90 active:scale-[0.97] transition-all"
+              >
+                <Lock className="h-3 w-3" />
+                Pay
+              </button>
+
+              {/* Mobile-only: open negotiation/order details */}
               <button
                 onClick={openDetails}
                 aria-label="View negotiation details"
                 className="lg:hidden hover:text-slate-600 transition-colors"
               >
-                <Info className="h-4.5 w-4.5" />
+                <Receipt className="h-4.5 w-4.5" />
               </button>
+
               <button aria-label="More options" className="hover:text-slate-600 transition-colors">
                 <MoreVertical className="h-4.5 w-4.5" />
               </button>
