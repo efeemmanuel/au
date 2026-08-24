@@ -233,7 +233,7 @@ export default function ChatPage({
 
               {/* Mobile-only quick pay badge */}
               <button
-                onClick={onPayEscrow}
+                onClick={openDetails}
                 className="lg:hidden flex items-center gap-1.5 rounded-full bg-[#0F2C52] text-white text-[11px] font-semibold px-3 py-1.5 hover:bg-[#0F2C52]/90 active:scale-[0.97] transition-all"
               >
                 <Lock className="h-3 w-3" />
@@ -241,13 +241,13 @@ export default function ChatPage({
               </button>
 
               {/* Mobile-only: open negotiation/order details */}
-              <button
+              {/* <button
                 onClick={openDetails}
                 aria-label="View negotiation details"
                 className="lg:hidden hover:text-slate-600 transition-colors"
               >
                 <Receipt className="h-4.5 w-4.5" />
-              </button>
+              </button> */}
 
               <button aria-label="More options" className="hover:text-slate-600 transition-colors">
                 <MoreVertical className="h-4.5 w-4.5" />
